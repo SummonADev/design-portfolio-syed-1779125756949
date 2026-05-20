@@ -74,7 +74,7 @@
 }
 
 .infoCard:hover {
-  border-color: rgba(124, 92, 252, 0.3);
+  border-color: rgba(224, 32, 32, 0.35);
 }
 
 .infoIcon {
@@ -147,7 +147,7 @@
 
 .input:focus {
   border-color: var(--color-accent);
-  background: rgba(124, 92, 252, 0.05);
+  background: rgba(224, 32, 32, 0.05);
 }
 
 .textarea {

@@ -34,18 +34,18 @@ button {
 
 /* Design Tokens */
 :root {
-  --color-bg: #0a0a0f;
-  --color-bg-card: #13131a;
-  --color-bg-card-hover: #1a1a24;
+  --color-bg: #0f0a0a;
+  --color-bg-card: #1a1010;
+  --color-bg-card-hover: #241515;
   --color-border: rgba(255, 255, 255, 0.08);
-  --color-text: #e8e8f0;
-  --color-text-muted: #888899;
-  --color-text-dim: #555566;
-  --color-accent: #7c5cfc;
-  --color-accent-light: #a385fd;
-  --color-accent-glow: rgba(124, 92, 252, 0.3);
-  --color-accent-subtle: rgba(124, 92, 252, 0.1);
-  --color-success: #4ecca3;
+  --color-text: #f0e8e8;
+  --color-text-muted: #998888;
+  --color-text-dim: #665555;
+  --color-accent: #e02020;
+  --color-accent-light: #ff5a3c;
+  --color-accent-glow: rgba(224, 32, 32, 0.35);
+  --color-accent-subtle: rgba(224, 32, 32, 0.1);
+  --color-success: #f7c948;
   --color-warning: #f7c948;
 
   --radius-sm: 6px;
@@ -54,7 +54,7 @@ button {
   --radius-full: 9999px;
 
   --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.4);
-  --shadow-glow: 0 0 40px rgba(124, 92, 252, 0.2);
+  --shadow-glow: 0 0 40px rgba(224, 32, 32, 0.25);
 
   --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 

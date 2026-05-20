@@ -1,6 +1,6 @@
 .section {
   padding: var(--section-padding);
-  background: linear-gradient(180deg, transparent, rgba(124, 92, 252, 0.03) 50%, transparent);
+  background: linear-gradient(180deg, transparent, rgba(224, 32, 32, 0.03) 50%, transparent);
 }
 
 .container {
@@ -100,7 +100,7 @@
 }
 
 .card:hover {
-  border-color: rgba(124, 92, 252, 0.3);
+  border-color: rgba(224, 32, 32, 0.35);
 }
 
 .cardTop {
@@ -137,7 +137,7 @@
 }
 
 .badge {
-  background: rgba(78, 204, 163, 0.15);
+  background: rgba(247, 201, 72, 0.15);
   color: var(--color-success);
   font-size: 0.72rem;
   font-weight: 700;
